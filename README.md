@@ -4,6 +4,8 @@
 
 Projet étudiant, pédagogique et sans but lucratif, réalisé dans le cadre de la SAÉ R3.03 « Concevoir des visualisations de données » du BUT Métiers du Multimédia et de l'Internet (IUT de l'Université Gustave Eiffel), sous la supervision de Philippe Gambette.
 
+Accédez au site en cliquant [ici](https://zach-7274.github.io/DataBechdel/). 👈
+
 ## Le test de Bechdel
 
 Un film réussit le test lorsqu'il répond « oui » aux trois questions suivantes :
